@@ -19,7 +19,7 @@ Lista de tareas moderna, interactiva y responsiva elaborada con HTML, CSS Y JAVA
    node server.js
    
 ## Ver el proyecto
-- Demo: https://github.com/sebasgortiz/todo-app-bdt.git
+- Demo:  https://sebasgortiz.github.io/lista-de-tareas-bdd/
 - Local: abre `index.html` en el navegador
 
 ## Autor
