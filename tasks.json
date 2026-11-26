@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "text": "Bienvenido a TODO APP!",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "text": "Esto es una lista de tareas",
+    "completed": true
+  },
+  {
+    "id": 1793363726478,
+    "text": "holis",
+    "completed": true
+  },
+  {
+    "id": 1795671364303,
+    "text": "HOLA",
+    "completed": true
+  }
+]
